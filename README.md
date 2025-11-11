@@ -1,0 +1,2 @@
+# john-connor
+ai warning
